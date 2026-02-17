@@ -9,7 +9,6 @@ class Program
         string first = Console.ReadLine();
         Console.WriteLine("what is your last name? " );
         string second = Console.ReadLine();
-
         Console.WriteLine($"your name is {second}, {first} {second}.");
     }
 }

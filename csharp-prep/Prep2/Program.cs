@@ -1,9 +1,2 @@
-using System;
-
-class Program
-{
-    static void Main(string[] args)
-    {
-        Console.WriteLine("Hello Prep2 World!");
-    }
-}
+List<string>words = new List<string>() 
+{ "apple", "banana", "cherry", "date" };

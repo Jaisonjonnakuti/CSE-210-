@@ -1,9 +1,6 @@
 using System;
+using System.ComponentModel.DataAnnotations;
 
-class Program
-{
-    static void Main(string[] args)
-    {
-        Console.WriteLine("Hello Sandbox World!");
-    }
-}
+
+Car myCar = new Car();
+        myCar.Run();
